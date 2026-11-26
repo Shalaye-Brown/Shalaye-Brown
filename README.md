@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Shalaye Brown 
 
-<!--
-**Shalaye-Brown/Shalaye-Brown** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm currently pursuing a Master of Science in Data Analytics in Business at Seattle Pacific University. My background is in business and employee relations. I'm interested in how data can be used to solve business problems, improve organizational performance, and support better decision-making for both people and organizations.
 
-Here are some ideas to get you started:
+## What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Expanding my skills in Python, R, machine learning, and data visualization.
+- Developing my ability to apply analytics to real-world business problems.
+- Building my data analytics portfolio as I progress through my graduate program.
+
+## Skills
+
+Microsoft Excel · SQL · Power BI · Data Visualization · Performance Analysis · Business Management · Employee Relations · Communicating Findings
+
+## Projects
+
+Coming soon!
+
+## Contact
+
+www.linkedin.com/in/shalaye-b-05939713a · shalayebrown@gmail.com
